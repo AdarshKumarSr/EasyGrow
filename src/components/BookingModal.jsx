@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 
-const WEB3FORMS_KEY = "YOUR_ACCESS_KEY_HERE"; // 🔑 replace once you have it
+const WEB3FORMS_KEY = "509decbb-9030-440f-b89a-9662dfd7e857"; 
 
 function IconClose({ className }) {
   return (
