@@ -2,6 +2,11 @@ import React from "react";
 import Button from "../utils/Button";
 import { IconFast, IconExpert, IconIndia } from "../utils/Icons";
 
+function scrollTo(id) {
+  const el = document.querySelector(id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
 export default function Hero() {
   return (
     <section className="relative pt-28 pb-20 bg-gradient-to-br from-white via-[#f5f5fb] to-[#eeeeff] overflow-hidden">
@@ -29,10 +34,18 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-wrap gap-3 mb-10">
-            <Button variant="primary" size="lg">
+            <Button
+              variant="primary"
+              size="lg"
+              onClick={() => scrollTo("#services")}
+            >
               Book a Service
             </Button>
-            <Button variant="secondary" size="lg">
+            <Button
+              variant="secondary"
+              size="lg"
+              onClick={() => scrollTo("#contact")}
+            >
               Contact Us
             </Button>
           </div>
@@ -63,7 +76,7 @@ export default function Hero() {
           <img
             src="/hero.png"
             alt="EasyGrow Business Registration"
-            className="w-full max-w-lg object-contain rounded-lg  animate-heroFloat"
+            className="w-full max-w-lg object-contain rounded-lg animate-heroFloat"
           />
         </div>
       </div>

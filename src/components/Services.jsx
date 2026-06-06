@@ -1,7 +1,8 @@
-import React from "react";
+import React, { useState } from "react";
 import { SERVICES } from "../utils/constants";
 import { IconFssai, IconGst, IconMsme, IconTrade, IconArrowRight } from "../utils/Icons";
 import Button from "../utils/Button";
+import BookingModal from "./BookingModal";
 
 const iconMap = {
   fssai: IconFssai,
@@ -11,6 +12,8 @@ const iconMap = {
 };
 
 export default function Services() {
+  const [activeService, setActiveService] = useState(null); // holds the selected service object
+
   return (
     <section id="services" className="py-24 bg-white">
       <div className="max-w-6xl mx-auto px-6">
@@ -64,6 +67,10 @@ export default function Services() {
                     variant="primary"
                     size="sm"
                     className="group-hover:bg-white group-hover:text-[#3b3dbf] transition-colors"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setActiveService(svc);
+                    }}
                   >
                     Book Now
                   </Button>
@@ -73,6 +80,14 @@ export default function Services() {
           })}
         </div>
       </div>
+
+      {/* Modal — rendered when a service is selected */}
+      {activeService && (
+        <BookingModal
+          service={activeService}
+          onClose={() => setActiveService(null)}
+        />
+      )}
     </section>
   );
 }

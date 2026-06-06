@@ -27,7 +27,7 @@ export const SERVICES = [
     id: "msme",
     icon: "msme",
     title: "MSME",
-    subtitle: "FREE",
+    subtitle: "₹899",
     description:
       "Unlock government benefits and MSME schemes for your growing business.",
   },
@@ -130,7 +130,7 @@ export const FAQS = [
   {
     question: "How long does GST registration take?",
     answer:
-      "Typically, GST registration takes 5–7 working days, subject to government processing and document verification. Our team ensures all filings are error-free to prevent delays.",
+      "Typically, GST registration takes 48 hours, subject to government processing and document verification. Our team ensures all filings are error-free to prevent delays.",
   },
   {
     question: "What documents are needed for FSSAI?",

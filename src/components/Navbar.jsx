@@ -2,6 +2,11 @@ import React, { useState, useEffect } from "react";
 import { NAV_LINKS } from "../utils/constants";
 import Button from "../utils/Button";
 
+function scrollTo(id) {
+  const el = document.querySelector(id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -11,6 +16,14 @@ export default function Navbar() {
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  const handleNavClick = (e, href) => {
+    if (href.startsWith("#")) {
+      e.preventDefault();
+      scrollTo(href);
+      setMenuOpen(false);
+    }
+  };
 
   return (
     <header
@@ -30,6 +43,7 @@ export default function Navbar() {
             <a
               key={link.label}
               href={link.href}
+              onClick={(e) => handleNavClick(e, link.href)}
               className="text-sm font-medium text-[#4a4a6a] hover:text-[#3b3dbf] transition-colors duration-150"
             >
               {link.label}
@@ -39,7 +53,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <div className="hidden md:block">
-          <Button variant="primary" size="md">
+          <Button variant="primary" size="md" onClick={() => scrollTo("#services")}>
             Book a Service
           </Button>
         </div>
@@ -63,13 +77,18 @@ export default function Navbar() {
             <a
               key={link.label}
               href={link.href}
+              onClick={(e) => handleNavClick(e, link.href)}
               className="text-sm font-medium text-[#4a4a6a] hover:text-[#3b3dbf]"
-              onClick={() => setMenuOpen(false)}
             >
               {link.label}
             </a>
           ))}
-          <Button variant="primary" size="md" className="w-full mt-2">
+          <Button
+            variant="primary"
+            size="md"
+            className="w-full mt-2"
+            onClick={() => { scrollTo("#services"); setMenuOpen(false); }}
+          >
             Book a Service
           </Button>
         </div>
