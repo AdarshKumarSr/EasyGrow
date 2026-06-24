@@ -30,7 +30,7 @@ export default function Hero() {
           <p className="text-[#6b6b8a] text-base leading-relaxed mb-8 max-w-md">
             Get your FSSAI, GST, MSME Registration and Trade License completed
             quickly, accurately, and affordably. Join 75,000+ businesses
-            registered with EasyGrow.
+            registered with SPS Consultants.
           </p>
 
           <div className="flex flex-wrap gap-3 mb-10">
@@ -75,7 +75,7 @@ export default function Hero() {
         <div className="flex justify-center md:justify-end">
           <img
             src="/hero.png"
-            alt="EasyGrow Business Registration"
+            alt="SPS Consultants Business Registration"
             className="w-full max-w-lg object-contain rounded-lg animate-heroFloat"
           />
         </div>

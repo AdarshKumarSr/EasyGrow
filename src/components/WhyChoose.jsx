@@ -24,7 +24,7 @@ export default function WhyChoose() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-14">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0f0f1a] mb-3">
-            Why Choose EasyGrow?
+            Why Choose SPS Consultants?
           </h2>
           <p className="text-[#6b6b8a] text-base max-w-xl mx-auto">
             Everything you need to register and run a compliant business in India

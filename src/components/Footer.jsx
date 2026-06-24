@@ -14,7 +14,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-1">
             <span className="font-display font-bold text-xl text-white mb-4 block">
-              EasyGrow
+              SPS Consultants
             </span>
             <p className="text-[#9999bb] text-sm leading-relaxed mb-6">
               The expert partner for all your Indian business compliance and
@@ -69,7 +69,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3">
           <p className="text-[#9999bb] text-xs">
-            © 2024 EasyGrow. All rights reserved. Professional Compliance Services.
+            © 2024 SPS Consultants. All rights reserved. Professional Compliance Services.
           </p>
           <p className="text-[#9999bb] text-xs">
             Made with ❤️ for Indian Entrepreneurs

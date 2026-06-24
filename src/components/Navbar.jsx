@@ -34,7 +34,7 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="/" className="font-display font-bold text-xl text-[#3b3dbf] tracking-tight">
-          EasyGrow
+          SPS Consultants
         </a>
 
         {/* Desktop Nav */}

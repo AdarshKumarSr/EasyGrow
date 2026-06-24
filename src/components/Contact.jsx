@@ -93,11 +93,11 @@ export default function Contact() {
               <span className="text-sm font-medium text-[#0f0f1a]">+91 8929662033</span>
             </a>
 
-            <a href="mailto:support@easygrow.in" className="flex items-center gap-3 group">
+            <a href="mailto:easygrow94@gmail.com" className="flex items-center gap-3 group">
               <span className="w-10 h-10 rounded-xl bg-[#eeeeff] flex items-center justify-center text-[#3b3dbf] group-hover:bg-[#3b3dbf] group-hover:text-white transition-colors">
                 <IconMail className="w-4 h-4" />
               </span>
-              <span className="text-sm font-medium text-[#0f0f1a]">support@easygrow.in</span>
+              <span className="text-sm font-medium text-[#0f0f1a]">easygrow94@gmail.com</span>
             </a>
 
             <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">

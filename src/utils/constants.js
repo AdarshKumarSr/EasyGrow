@@ -113,13 +113,13 @@ export const FEATURES = [
 export const TESTIMONIALS = [
   {
     rating: 5,
-    text: "EasyGrow handled my GST registration flawlessly. What took my friends months only took me a few days with their help. Truly professional assistance!",
+    text: "SPS Consultants handled my GST registration flawlessly. What took my friends months only took me a few days with their help. Truly professional assistance!",
     name: "Arjun Sharma",
     role: "Founder, StreetBite Cafe",
   },
   {
     rating: 5,
-    text: "As a woman entrepreneur, navigating MSME benefits was confusing. EasyGrow made it simple and got my registration done while I focused on my product.",
+    text: "As a woman entrepreneur, navigating MSME benefits was confusing. SPS Consultants made it simple and got my registration done while I focused on my product.",
     name: "Priya Rao",
     role: "Owner, Fabric Stories",
   },
