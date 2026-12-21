@@ -90,7 +90,7 @@ export default function Contact() {
               <span className="w-10 h-10 rounded-xl bg-[#eeeeff] flex items-center justify-center text-[#3b3dbf] group-hover:bg-[#3b3dbf] group-hover:text-white transition-colors">
                 <IconPhone className="w-4 h-4" />
               </span>
-              <span className="text-sm font-medium text-[#0f0f1a]">+91 8929662033</span>
+              <span className="text-sm font-medium text-[#0f0f1a]">+91 97116 91421</span>
             </a>
 
             <a href="mailto:easygrow94@gmail.com" className="flex items-center gap-3 group">
