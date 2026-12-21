@@ -20,7 +20,7 @@ function IconCheck({ className }) {
   );
 }
 
-const WHATSAPP_NUMBER = "918929662033";
+const WHATSAPP_NUMBER = "919711691421";
 
 export default function Contact() {
   const [form, setForm] = useState({
